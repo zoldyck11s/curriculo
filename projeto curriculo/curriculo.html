@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo Vitor Hugo</title>
+    <link rel="stylesheet" href="style-azul.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header>
+        <h1>Vitor Hugo</h1>
+        <div id="perfil">
+            <figure>
+                <img src="imagens/Casal e cachorro no café.png" width="200" height="175"
+                    alt="Eu e minha namorada animados por IA">
+                <figcaption>Eu e minha namorada animados por IA</figcaption>
+            </figure>
+        </div>
+        <h2>Desenvolvedor Back-end</h2>
+    </header>
+
+    <!-- NAVBAR -->
+    <nav>
+        <a href="#sobre-mim">Sobre</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#formacao">Formação</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#video">Vídeo</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <!-- SEÇÕES -->
+    <main>
+        <!-- SOBRE MIM -->
+        <section id="sobre-mim">
+            <h3>Sobre mim:</h3>
+            <p>Me chamo Vitor, tenho 23 anos e atualmente estou no 2° semestre de Ciência da Computação.
+                Gosto de jogos, gatos, animes, mangas e muito rock 🤘.
+            </p>
+        </section>
+
+        <!-- EXPERIÊNCIA -->
+        <section id="experiencia">
+            <h3>Histórico de experiência</h3>
+            <table>
+                <caption>Histórico de empregos</caption>
+                <thead>
+                    <tr>
+                        <th>Empresa</th>
+                        <th>Cargo</th>
+                        <th>Tempo</th>
+                        <th>Salário</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Himeya</td>
+                        <td>Atendente</td>
+                        <td>6 meses</td>
+                        <td>R$1.500,00</td>
+                    </tr>
+                    <tr>
+                        <td>Casa do Sabor</td>
+                        <td>Atendente de lanchonete</td>
+                        <td>2 anos</td>
+                        <td>R$2.221,43</td>
+                    </tr>
+                    <tr>
+                        <td>Fiat</td>
+                        <td>Estoquista</td>
+                        <td>Emprego atual</td>
+                        <td>R$2.607,00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- FORMAÇÃO -->
+        <section id="formacao">
+            <h3>Formação Acadêmica</h3>
+            <ul>
+                <li>Ensino médio completo (12/2019)</li>
+                <li>Ciência da Computação (cursando 2° semestre)</li>
+                <li>Pacote Office (Word, Excel, PowerPoint 12/2020)</li>
+                <li>Japonês básico (Kumon)</li>
+            </ul>
+        </section>
+
+        <!-- HABILIDADES -->
+        <section id="habilidades">
+            <h3>Habilidades Técnicas</h3>
+            <ul>
+                <li>Python básico</li>
+                <li>HTML e CSS básico</li>
+                <li>Lógica de programação</li>
+                <li>Java básico</li>
+            </ul>
+
+            <h3>Habilidades Interpessoais</h3>
+            <ol>
+                <li>Transformar histórias tristes em melodia</li>
+                <li>Trabalhar bem sob pressão</li>
+                <li>Inteligência emocional</li>
+                <li>Comunicação eficaz</li>
+            </ol>
+        </section>
+
+        <!-- VÍDEO -->
+        <section id="video">
+            <figure class="video-container">
+                <video controls>
+                    <source src="videos/voce_ja_provou.mp4" type="video/mp4">
+                    Seu navegador não suporta o elemento de vídeo.
+                </video>
+                <figcaption>Esse pobre dev</figcaption>
+            </figure>
+        </section>
+
+        <!-- CONTATO -->
+        <section id="contato">
+            <h3>Contato</h3>
+            <form action="#" method="post">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" name="telefone">
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem"></textarea>
+
+                <fieldset>
+                    <legend>Como prefere ser contatado?</legend>
+                    <label><input type="radio" name="contato" value="email"> Email</label>
+                    <label><input type="radio" name="contato" value="telefone"> Telefone</label>
+                    <label><input type="radio" name="contato" value="whatsapp"> WhatsApp</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Áreas de interesse</legend>
+                    <label><input type="checkbox" name="interesse" value="frontend"> Front-End</label>
+                    <label><input type="checkbox" name="interesse" value="backend"> Back-End</label>
+                    <label><input type="checkbox" name="interesse" value="ux"> UX/UI</label>
+                </fieldset>
+
+                <label for="linguagem">Selecione sua linguagem favorita:</label>
+                <select id="linguagem" name="linguagem" required>
+                    <option value="">-- Escolha uma linguagem --</option>
+                    <option value="javascript">JavaScript</option>
+                    <option value="python">Python</option>
+                    <option value="java">Java</option>
+                    <option value="csharp">C#</option>
+                    <option value="php">PHP</option>
+                    <option value="typescript">TypeScript</option>
+                    <option value="ruby">Ruby</option>
+                    <option value="go">Go</option>
+                    <option value="nodejs">Node.js</option>
+                </select>
+
+                <button type="submit">Enviar</button>
+                <button type="reset">Limpar Formulário</button>
+            </form>
+        </section>
+    </main>
+</body>
+
+</html>
